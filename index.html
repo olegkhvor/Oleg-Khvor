@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Удивительный мир Гамбола - Поиск персонажей</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Удивительный мир Гамбола</h1>
+            <p>Найди своего любимого персонажа!</p>
+        </div>
+
+        <div class="search-section">
+            <div class="search-box">
+                <input type="text" class="search-input" placeholder="Введи имя персонажа (Гамбол, Дарвин, Пенни)">
+                <button class="search-btn">Найти</button>
+            </div>
+        </div>
+
+        <div class="results-section">
+            <div class="loading">
+                <div class="spinner"></div>
+                <p>Ищем персонажа в Элморе...</p>
+            </div>
+
+            <div class="error-message">
+                <h3>Ой! Что-то пошло не так!</h3>
+                <p>Не удалось найти информацию о персонажах.</p>
+            </div>
+
+            <div class="no-results">
+                <h3>Персонаж не найден!</h3>
+                <p>Попробуй другое имя.</p>
+            </div>
+
+            <div class="character-card">
+                <div class="character-header">
+                    <div class="character-image">
+                        <img src="" alt="Персонаж" class="character-img">
+                    </div>
+                    <div class="character-basic-info">
+                        <h2 class="character-name">Гамбол Ваттерсон</h2>
+                        <div class="character-russian">Gumball Watterson</div>
+                        <div class="character-species">Кот</div>
+                    </div>
+                </div>
+                
+                <div class="character-content">
+                    <div class="character-info">
+                        <div class="info-group">
+                            <h3>Основная информация</h3>
+                            <p><strong>Возраст:</strong> <span class="character-age">12 лет</span></p>
+                            <p><strong>Характер:</strong> <span class="character-personality">Наивный, энергичный, оптимистичный</span></p>
+                            <p><strong>Первое появление:</strong> <span class="character-first-appearance">The DVD</span></p>
+                        </div>
+                        
+                        <div class="info-group">
+                            <h3>Описание</h3>
+                            <p class="character-description">Главный герой, синий кот, который всегда попадает в невероятные приключения</p>
+                            
+                            <h3>Семья</h3>
+                            <div class="family-list character-family">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="info-group">
+                        <h3>Актёр озвучки</h3>
+                        <p class="character-voice-actor">Логан Гроув</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Создано для фанатов Удивительного мира Гамбола</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
